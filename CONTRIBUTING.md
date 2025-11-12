@@ -31,6 +31,13 @@
                     <sub><b>Aryan  Mangrule</b></sub>
                 </a> 
             </td>
+           <td align="center">
+                <a href="https://github.com/aryanmangrule402/">
+                    <img src="https://avatars.githubusercontent.com/u/132284891?v=4" width="100px;" alt="Ali Solanki"/>
+                    <br />
+                    <sub><b>Suraish</b></sub>
+                </a> 
+            </td>
              <td align="center">
                 <a href="https://github.com/codewithgaani">
                     <img src="https://avatars.githubusercontent.com/u/174890660?v=4" width="100px;" alt="Ali Solanki"/>
